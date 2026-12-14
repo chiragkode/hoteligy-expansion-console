@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoteligy Expansion Console · Asia &amp; Middle East</title>
+<meta name="description" content="Account intelligence console ranking resort groups in Asia, the Maldives and the Middle East for Hoteligy's resort operating system.">
+<meta name="claude:search" content="A dark sales intelligence console for a resort guest-experience software company entering Asia and the Middle East. Ranks 20 resort groups by fit and timing with adjustable weight sliders, shows a live news signal feed, a market by entry-play heatmap, an account drawer with buying committee, Hoteligy modules to lead with, reference client and a three-touch sequence, a partner map and a 90-day plan. Also called a GTM radar, territory plan, ABM dashboard or prospect scraper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e1a;--side:#0d1222;--panel:#121a2e;--panel2:#18223a;--line:#22304d;--ink:#e8edf7;--mute:#8b97b3;--dim:#5d6a87;--acc:#ff7a59;--acc2:#2dd4bf;--blue:#5b8cff;--warn:#fbbf24;--good:#34d399}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+aside{background:var(--side);border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin:0 6px 18px}
+.logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--acc),#ffb27a);display:grid;place-items:center;font-style:normal;color:#1a0d08;font-size:14px}
+aside a.nav{color:var(--mute);padding:8px 10px;border-radius:8px;display:flex;justify-content:space-between;font-weight:500}
+aside a.nav:hover,aside a.nav.on{background:var(--panel);color:var(--ink);text-decoration:none}
+aside a.nav span{font-size:11px;background:var(--panel2);padding:1px 7px;border-radius:99px;color:var(--mute)}
+aside .foot{margin-top:auto;font-size:11px;color:var(--dim);padding:0 6px;line-height:1.45}
+main{padding:0 28px 60px}
+.top{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:wrap}
+.top h1{font-size:17px;margin:0;font-weight:600}.top .crumb{color:var(--dim);font-weight:500}
+.pill{font-size:11px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.pill.live{border-color:#1f5f52;color:var(--acc2)}.pill.live:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc2);margin-right:6px;box-shadow:0 0 8px var(--acc2)}
+.top .sp{flex:1}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--ink);padding:7px 12px;border-radius:8px;font:inherit;font-weight:500;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#1a0d08}
+.brief{margin:22px 0 6px;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.brief h2{margin:0 0 6px;font-size:20px;letter-spacing:-.01em}.brief p{margin:0;color:var(--mute)}
+.brief b{color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:16px 0}
+.kpi .v{font-size:26px;font-weight:700;letter-spacing:-.02em}.kpi .l{color:var(--mute);font-size:12px}
+.kpi .d{font-size:11px;color:var(--good);margin-top:2px}
+section{margin-top:26px}section>h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:0 0 10px;font-weight:600;display:flex;align-items:center;gap:10px}
+.grid2{display:grid;grid-template-columns:1fr 340px;gap:16px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+select,input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:7px 10px;border-radius:8px;font:inherit}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);font-weight:600;cursor:pointer;user-select:none;white-space:nowrap}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--panel2)}
+.acct b{display:block;font-weight:600}.acct small{color:var(--dim)}
+.tier{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px}
+.t1{background:#3a1d16;color:var(--acc)}.t2{background:#13302c;color:var(--acc2)}.t3{background:#1b2440;color:var(--blue)}
+.bar{height:6px;border-radius:4px;background:var(--panel2);overflow:hidden;width:90px;display:inline-block;vertical-align:middle;margin-right:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#ffb27a)}
+.bar.t i{background:linear-gradient(90deg,var(--blue),var(--acc2))}
+.score{font-weight:700;font-size:15px}
+.chip{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--panel2);color:var(--mute);margin:1px 3px 1px 0;white-space:nowrap}
+.chip.hot{background:#3a1d16;color:var(--acc)}
+.w label{display:grid;grid-template-columns:1fr 40px;font-size:12px;color:var(--mute);margin:8px 0 2px}
+.w input{width:100%;accent-color:var(--acc)}
+.w small{color:var(--dim);display:block;font-size:11px;margin-top:8px}
+.feed .it{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:78px 1fr;gap:10px}
+.feed .it:last-child{border:0}.feed .dt{color:var(--dim);font-size:11px}
+.feed .ty{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--warn)}
+.feed .hl{font-weight:500}.feed .src{color:var(--dim);font-size:11px}
+.heat{display:grid;gap:3px}.heat div{padding:8px;border-radius:6px;font-size:12px;text-align:center}
+.heat .h{background:none;color:var(--dim);font-size:11px;text-align:left}
+.drawer{position:fixed;top:0;right:0;height:100vh;width:min(560px,100vw);background:var(--side);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .25s;z-index:20;overflow:auto;padding:22px}
+.drawer.open{transform:none;box-shadow:-30px 0 60px #0008}
+.drawer h2{margin:6px 0 4px;font-size:19px}.drawer h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin:20px 0 6px}
+.drawer p{margin:0;color:#c9d2e6}.drawer ul,.drawer ol{margin:0;padding-left:18px;color:#c9d2e6}.drawer li{margin:4px 0}
+.fx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.fx div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px}
+.fx b{display:block;font-size:16px}.fx span{font-size:11px;color:var(--dim)}
+.x{float:right}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.plan h4{margin:0 0 6px}.plan ul{margin:0;padding-left:18px;color:var(--mute)}.plan li{margin:4px 0}
+.note{color:var(--dim);font-size:12px;margin-top:30px}
+@media(max-width:1100px){.grid2,.brief{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.plan{grid-template-columns:1fr}}
+@media(max-width:760px){body{grid-template-columns:1fr}aside{display:none}main{padding:0 14px 40px}.hide-m{display:none}}
+</style>
+</head>
+<body>
+<aside>
+  <div class="logo"><i>H</i>Expansion Console</div>
+  <a class="nav on" href="#accounts">Accounts <span id="nA"></span></a>
+  <a class="nav" href="#signals">Signals <span id="nS"></span></a>
+  <a class="nav" href="#heat">Market map</a>
+  <a class="nav" href="#partners">Partners <span id="nP"></span></a>
+  <a class="nav" href="#plan">90-day plan</a>
+  <a class="nav" href="#method">Method</a>
+  <div class="foot">Built for Hoteligy's Asia &amp; Middle East launch by Chirag Kode.<br>Public sources only. Data refresh: <span id="built"></span></div>
+</aside>
+<main>
+  <div class="top">
+    <h1><span class="crumb">Hoteligy /</span> Asia &amp; Middle East territory</h1>
+    <span class="pill live">Signals refreshed <span id="built2"></span></span>
+    <span class="pill">Prepared for Néstor Toledo Díaz, CEO</span>
+    <span class="sp"></span>
+    <button class="btn" id="csv">Export CSV</button>
+    <button class="btn pri" onclick="openAcc(0)">Open top account</button>
+  </div>
+
+  <div class="brief">
+    <div class="card">
+      <h2>Where Hoteligy's next 20 resort groups are</h2>
+      <p>Hoteligy already wins where guests stay seven days and spend across many outlets: Iberostar, H10, Lopesan, Dreams. This console finds the same resort model in Thailand, the Maldives, Indonesia, the UAE and Saudi Arabia, then ranks each group by <b>fit</b> with Hoteligy's modules and <b>timing</b> from fresh openings and pipeline news. Three of the top five already have a door open through a live Hoteligy client.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:15px">This week's call</h2>
+      <p id="call"></p>
+    </div>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section id="accounts">
+    <h3>Ranked accounts</h3>
+    <div class="grid2">
+      <div class="card" style="padding:12px 12px 4px">
+        <div class="toolbar">
+          <input type="search" id="q" placeholder="Search group, resort, module">
+          <select id="fm"><option value="">All markets</option></select>
+          <select id="fp"><option value="">All entry plays</option></select>
+          <select id="ft"><option value="">All tiers</option><option>Tier 1</option><option>Tier 2</option><option>Tier 3</option></select>
+        </div>
+        <div style="overflow-x:auto"><table>
+          <thead><tr><th data-k="rank">#</th><th data-k="name">Account</th><th data-k="tier">Tier</th><th data-k="fit">Fit</th><th data-k="timing" class="hide-m">Timing</th><th data-k="score">Priority</th><th class="hide-m">Lead module</th></tr></thead>
+          <tbody id="tb"></tbody>
+        </table></div>
+      </div>
+      <div style="display:grid;gap:16px;align-content:start">
+        <div class="card w">
+          <h3 style="margin:0;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em">Scoring weights</h3>
+          <div id="ws"></div>
+          <small>Drag to re-rank live. Each factor is scored 0 to 5 per account; priority is the weighted share of the maximum.</small>
+        </div>
+        <div class="card feed" id="signals">
+          <h3 style="margin:0 0 4px;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em">Signal feed</h3>
+          <div id="feed"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="heat">
+    <h3>Market map: accounts by market and entry play</h3>
+    <div class="card" style="overflow-x:auto"><div class="heat" id="hm"></div></div>
+  </section>
+
+  <section id="partners">
+    <h3>Integration gaps and channel partners for the region</h3>
+    <div class="card"><table><thead><tr><th>Partner</th><th>Type</th><th>Why it matters in Asia &amp; the Gulf</th></tr></thead><tbody id="pt"></tbody></table></div>
+  </section>
+
+  <section id="plan">
+    <h3>90-day plan for the SDR seat</h3>
+    <div class="plan">
+      <div class="card"><h4>Days 1 to 30: warm doors</h4><ul><li>Reference calls with Fairmont Maldives, Sheraton and NEOM teams.</li><li>Open Accor and Marriott Maldives sister resorts using those references.</li><li>Riu: reach the Phuket and Maldives GMs while Riu Palace Phuket is new.</li><li>Map buying committees for all Tier 1 accounts.</li></ul></div>
+      <div class="card"><h4>Days 31 to 60: Bangkok and the Gulf</h4><ul><li>In-person meetings at Minor, Centara and Dusit head offices in Bangkok.</li><li>Rixos and Club Med: lead with buffet labels, sunbed booking and the activity agenda.</li><li>Red Sea Global and Radisson Saudi: pitch day-one setup for new openings.</li></ul></div>
+      <div class="card"><h4>Days 61 to 90: pipeline</h4><ul><li>Target 12 qualified meetings and 3 pilots across Tier 1 and Tier 2.</li><li>Shortlist a LINE and a Thai payment gateway partner with product.</li><li>Sign one OPERA reseller in Thailand or the UAE for openings intel.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="method">
+    <h3>Method</h3>
+    <div class="card" style="color:var(--mute)">
+      <p style="margin:0 0 8px"><b style="color:var(--ink)">Fit</b> comes from Hoteligy's own pitch and client list: resort format, all-inclusive or outlet-heavy stays, a link to a live Hoteligy client or to Spain, reach from Bangkok, and how many properties one decision covers.</p>
+      <p style="margin:0 0 8px"><b style="color:var(--ink)">Timing</b> comes from the signal collector (<span class="mono">scraper/collect_signals.py</span>), which searches news for openings, signings and expansion per account and writes <span class="mono">data/signals.json</span>. A GitHub Action reruns it every Monday and rebuilds this page.</p>
+      <p style="margin:0">Proof points quoted to prospects are Hoteligy's published results: about 40% fewer front-desk inquiries, about 60% more use of in-stay services, live in 2 to 4 weeks.</p>
+    </div>
+  </section>
+  <p class="note">An independent working sample by Chirag Kode for the SDR, Asia &amp; Middle East role. Not an official Hoteligy document. Built from public sources; verify each signal before outreach.</p>
+</main>
+
+<div class="drawer" id="dr"></div>
+
+<script>
+const D={"accounts": [{"name": "Riu Hotels & Resorts: Riu Palace Phuket, Riu Atoll / Palace Maldivas, Riu Dubai", "group": "RIU (Spain/TUI)", "market": "Maldives, UAE, Thailand", "play": "Home-market chain", "modules": "Sunbed booking, buffet labels, excursions, Smart TV", "why": "Spanish all-inclusive operator with the exact resort model Hoteligy already runs for Iberostar, H10 and Lopesan. Same buying culture, same languages, decisions made in Palma.", "resort": 5, "ai": 5, "link": 5, "hub": 5, "chain": 5, "timing": 5, "reference": "Iberostar, H10, Lopesan", "personas": ["Corporate Director, Guest Experience (Spain HQ)", "Regional VP Operations, Asia / Middle East", "Chain CIO / Head of Digital"], "signals": [{"account": "Riu", "date": "2026-09-25", "headline": "Riu Palace Phuket opens in Mai Khao: 504 rooms, the first RIU in Thailand", "source": "larevuedeshotels.com", "url": "https://larevuedeshotels.com/en/hotel-riu-palace-phuket-opens-in-mai-khao-504-rooms-and-the-first-riu", "type": "New opening"}, {"account": "Riu", "date": "2026-02-02", "headline": "RIU opens Riu Palace Swahili in Zanzibar, its newest Indian Ocean resort", "source": "hotel-online.com", "url": "https://www.hotel-online.com/news/riu-opens-riu-palace-swahili-its-first-elite-club-hotel-in-zanzibar", "type": "New opening"}]}, {"name": "Meliá Hotels International: Meliá Bali, Meliá Koh Samui, Meliá Desert Palm Dubai", "group": "Meliá (Spain)", "market": "Indonesia, Thailand, UAE", "play": "Home-market chain", "modules": "Guest webapp, chain app, guest CRM", "why": "The biggest Spanish chain in Asia and not on the client list yet. A chain-wide guest profile and direct-booking app speak to Meliá's loyalty push.", "resort": 5, "ai": 4, "link": 4, "hub": 5, "chain": 5, "timing": 2, "reference": "Iberostar, H10", "personas": ["Corporate Director, Guest Experience (Spain HQ)", "Regional VP Operations, Asia / Middle East", "Chain CIO / Head of Digital"], "signals": []}, {"name": "Barceló Hotel Group / Occidental: Dubai properties", "group": "Barceló (Spain)", "market": "UAE", "play": "Expand an existing client", "modules": "Chain app, room service, surveys", "why": "Occidental is already a Hoteligy client in Europe. Rolling the same brand standard into its Dubai hotels is an internal reference sale.", "resort": 3, "ai": 3, "link": 5, "hub": 3, "chain": 4, "timing": 2, "reference": "Occidental (live)", "personas": ["GM of the live Hoteligy property (reference call)", "Area / Cluster Director of Operations", "Regional IT Director"], "signals": []}, {"name": "Accor Maldives cluster: Raffles Meradhoo, Pullman Maamutaa, Mövenpick Kuredhivaru", "group": "Accor (France)", "market": "Maldives", "play": "Expand an existing client", "modules": "Excursions, vehicle/boat tracking, Smart TV, AI concierge", "why": "Fairmont Maldives is already live. Sister Accor islands share the same transfer, dining and excursion problems, and the Fairmont team is the reference call.", "resort": 5, "ai": 4, "link": 5, "hub": 4, "chain": 4, "timing": 3, "reference": "Fairmont Maldives (live)", "personas": ["GM of the live Hoteligy property (reference call)", "Area / Cluster Director of Operations", "Regional IT Director"], "signals": []}, {"name": "Marriott Maldives cluster (Sheraton Full Moon's sister resorts)", "group": "Marriott (US)", "market": "Maldives", "play": "Expand an existing client", "modules": "Restaurant booking, excursions, surveys", "why": "Sheraton is a listed client in the region. Island resorts with many outlets and boats are where room-service and activity bookings show quick uplift.", "resort": 5, "ai": 3, "link": 4, "hub": 4, "chain": 3, "timing": 2, "reference": "Sheraton (live)", "personas": ["GM of the live Hoteligy property (reference call)", "Area / Cluster Director of Operations", "Regional IT Director"], "signals": []}, {"name": "Radisson Hotel Group: Saudi Arabia and UAE pipeline", "group": "Radisson (Belgium)", "market": "Saudi Arabia, UAE", "play": "Expand an existing client", "modules": "Guest webapp, digital signage, staff ops", "why": "Radisson Blu and Park Inn already use Hoteligy in Europe. The group is opening fast in Saudi, so new openings can start on Hoteligy from day one.", "resort": 2, "ai": 2, "link": 5, "hub": 3, "chain": 5, "timing": 4, "reference": "Radisson Blu, Park Inn (live)", "personas": ["GM of the live Hoteligy property (reference call)", "Area / Cluster Director of Operations", "Regional IT Director"], "signals": [{"account": "Radisson", "date": "2026-09-29", "headline": "Radisson signs 1,500+ keys in Saudi Arabia, with 50 hotels open and in development", "source": "hospitalitynet.org", "url": "https://www.hospitalitynet.org/news/4134638/radisson-hotel-group-strengthens-middle-east-and-northeast-africa-growth-with-landmark-signings-openings-and-branded-residences", "type": "Pipeline"}]}, {"name": "Red Sea Global: Six Senses Southern Dunes, St. Regis Red Sea, Ritz-Carlton Reserve Nujuma", "group": "Red Sea Global (Saudi)", "market": "Saudi Arabia", "play": "Expand an existing client", "modules": "Vehicle tracking, crowd control, AI concierge, signage", "why": "NEOM is a client, and Red Sea Global is the next giga-project on the same coast with remote resorts, buggies and boats. Destination-wide operations fit Hoteligy's modules.", "resort": 5, "ai": 3, "link": 4, "hub": 2, "chain": 4, "timing": 5, "reference": "NEOM (live)", "personas": ["GM of the live Hoteligy property (reference call)", "Area / Cluster Director of Operations", "Regional IT Director"], "signals": [{"account": "Red Sea", "date": "2026-12-13", "headline": "FAENA The Red Sea debuts on Shura Island, the 13th resort Red Sea Global opened in 2026", "source": "latteluxurynews.com", "url": "https://latteluxurynews.com/2026/12/13/faena-the-red-sea-shira-island-debuts/", "type": "New opening"}]}, {"name": "Rixos (Ennismore/Accor): Rixos The Palm, Rixos Premium Saadiyat, Rixos Saudi", "group": "Ennismore / Accor", "market": "UAE, Saudi Arabia", "play": "All-inclusive whitespace", "modules": "Sunbed booking, buffet labels, entertainment agenda (Acttiv), surveys", "why": "Rixos runs the all-inclusive format in the Gulf. Buffet labels in 12 languages and the entertainment agenda solve problems Rixos guests see every day.", "resort": 5, "ai": 5, "link": 3, "hub": 3, "chain": 4, "timing": 5, "reference": "Princess, H10, Lopesan (all-inclusive)", "personas": ["VP Operations / All-Inclusive Product", "Group Director of F&B", "Director of Revenue & Upsell"], "signals": [{"account": "Rixos", "date": "2026-10-11", "headline": "Rixos Murjana (KAEC, Saudi) adds overwater villas to its all-inclusive resort and waterpark", "source": "larevuedeshotels.com", "url": "https://larevuedeshotels.com/en/rixos-murjana-resort-opens-five-adults-only-overwater-villas-from", "type": "Expansion"}, {"account": "Rixos", "date": "2026-07-21", "headline": "Rixos Obhur Jeddah and Rixos Murjana named among Saudi Arabia's new all-inclusive resorts", "source": "cntravellerme.com", "url": "https://www.cntravellerme.com/gallery/new-hotels-in-saudi-arabia-for-2026-from-wellness-retreats-to-red-sea-resorts", "type": "New opening"}]}, {"name": "Club Med: Phuket, Bali, Bintan, Kani & Finolhu Maldives", "group": "Club Med (France)", "market": "Thailand, Indonesia, Maldives", "play": "All-inclusive whitespace", "modules": "Activity booking, kids club, signage, guest CRM", "why": "All-inclusive villages with dense activity programmes in four of the target markets. One regional decision covers many resorts.", "resort": 5, "ai": 5, "link": 3, "hub": 5, "chain": 5, "timing": 5, "reference": "Pierre & Vacances, TUI Blue", "personas": ["VP Operations / All-Inclusive Product", "Group Director of F&B", "Director of Revenue & Upsell"], "signals": [{"account": "Club Med", "date": "2026-09-07", "headline": "Club Med marks Asia for a major portfolio expansion", "source": "ttgasia.com", "url": "https://www.ttgasia.com/2026/09/07/club-med-marks-asia-for-massive-portfolio-expansion/", "type": "Expansion"}, {"account": "Club Med", "date": "2026-04-21", "headline": "Club Med to open a new Exclusive Collection resort in Thailand", "source": "travelpulse.com", "url": "https://www.travelpulse.com/news/hotels-and-resorts/club-med-to-open-new-exclusive-collection-resort-in-thailand", "type": "Pipeline"}]}, {"name": "Minor Hotels: Anantara, Avani (Bangkok HQ)", "group": "Minor Hotels (Thailand)", "market": "Thailand, Maldives, UAE", "play": "Regional chain, Bangkok HQ", "modules": "Chain app, excursions, restaurant booking, guest CRM", "why": "Headquartered in Bangkok, so the SDR can meet the decision makers in person. Anantara's Maldives and Thailand resorts are experience-led and outlet-heavy.", "resort": 5, "ai": 4, "link": 2, "hub": 5, "chain": 5, "timing": 3, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["SVP Brand & Guest Experience (Bangkok HQ)", "Group Director of Technology", "VP Commercial / Loyalty"], "signals": [{"account": "Minor", "date": "2026-11-16", "headline": "Thai luxury leads Minor's quarter; $50M Anantara Siam Bangkok renovation completed", "source": "skift.com", "url": "https://skift.com/2026/11/16/thai-luxury-leads-minors-quarter-despite-tourist-slump/", "type": "Financials"}]}, {"name": "Centara Hotels & Resorts: Centara Grand Maldives, Ras Fushi, Phuket and Hua Hin resorts", "group": "Centara (Thailand)", "market": "Thailand, Maldives", "play": "Regional chain, Bangkok HQ", "modules": "All-inclusive add-ons, kids club, buffet labels", "why": "Bangkok-based group with all-inclusive islands in the Maldives and family resorts in Thailand, the closest Asian match to Hoteligy's Canary Islands clients.", "resort": 5, "ai": 5, "link": 2, "hub": 5, "chain": 5, "timing": 3, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["SVP Brand & Guest Experience (Bangkok HQ)", "Group Director of Technology", "VP Commercial / Loyalty"], "signals": [{"account": "Centara", "date": "2026-06-18", "headline": "The Atollia by Centara reviewed: Centara's newest Maldives resort", "source": "theweek.com", "url": "https://theweek.com/culture-life/travel/the-atollia-by-centara-mirage-lagoon-resort-maldives-review", "type": "New opening"}]}, {"name": "Dusit International: Dusit Thani Maldives, Dusit Laguna, Middle East hotels", "group": "Dusit (Thailand)", "market": "Thailand, Maldives, UAE", "play": "Regional chain, Bangkok HQ", "modules": "Guest webapp, AI concierge, surveys", "why": "Bangkok HQ, resorts in both target regions. A digital guest journey project fits a group rebuilding its brand standards.", "resort": 4, "ai": 3, "link": 2, "hub": 5, "chain": 4, "timing": 3, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["SVP Brand & Guest Experience (Bangkok HQ)", "Group Director of Technology", "VP Commercial / Loyalty"], "signals": [{"account": "Dusit", "date": "2026-07-10", "headline": "Dusit International signs two ASAI hotels for southern Thailand", "source": "tophotel.news", "url": "https://tophotel.news/dusit-international-signs-two-asai-hotels-for-southern-thailand/", "type": "Pipeline"}]}, {"name": "Banyan Group: Laguna Phuket integrated resort", "group": "Banyan Group (Singapore)", "market": "Thailand", "play": "Destination resort", "modules": "Vehicle tracking (shuttles/boats), crowd control, shared guest app", "why": "Several hotels share one destination with shuttles, lagoon boats and shared outlets. Hoteligy's vehicle tracking and one-panel CMS fit a multi-hotel site.", "resort": 5, "ai": 3, "link": 2, "hub": 5, "chain": 4, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["Destination GM / Estate Director", "Director of Transport & Recreation", "Head of IT, Integrated Resort"], "signals": []}, {"name": "Atmosphere Core: OZEN Reserve Bolifushi, OZEN Maadhoo, Varu, Kandima", "group": "Atmosphere Core (Maldives)", "market": "Maldives, India, Sri Lanka", "play": "All-inclusive whitespace", "modules": "Room service with payment, restaurant booking, excursions", "why": "Built on the all-inclusive 'Indulgence' plan and expanding into India and Sri Lanka, so one win opens three markets.", "resort": 5, "ai": 5, "link": 2, "hub": 3, "chain": 4, "timing": 3, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["VP Operations / All-Inclusive Product", "Group Director of F&B", "Director of Revenue & Upsell"], "signals": [{"account": "Atmosphere", "date": "2026-09-24", "headline": "Atmosphere Core opens ONE Atmosphere Suites in Gurugram as it grows into India", "source": "indystar.com", "url": "https://www.indystar.com/press-release/story/127254/atmosphere-core-opens-one-atmosphere-suites-in-gurugram-introducing-a-new-approach-to-modern-hospitality/", "type": "Expansion"}]}, {"name": "Sun Siyam Resorts: Siyam World, Sun Siyam Iru Fushi, Olhuveli", "group": "Sun Siyam (Maldives)", "market": "Maldives, Sri Lanka", "play": "All-inclusive whitespace", "modules": "Sunbed and activity booking, signage, excursions", "why": "Big-island all-inclusive resorts with water parks and many outlets. Classic upsell-during-stay case.", "resort": 5, "ai": 5, "link": 2, "hub": 3, "chain": 4, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["VP Operations / All-Inclusive Product", "Group Director of F&B", "Director of Revenue & Upsell"], "signals": []}, {"name": "Outrigger: Outrigger Maldives Maafushivaru, Outrigger Phuket and Koh Samui", "group": "Outrigger (US)", "market": "Maldives, Thailand", "play": "Regional resort chain", "modules": "Guest webapp, excursions, surveys", "why": "Beach-only brand with resorts in both regions, run from a Bangkok regional office.", "resort": 5, "ai": 3, "link": 1, "hub": 5, "chain": 3, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["Regional VP Operations", "Director of Digital Guest Journey", "Cluster GM"], "signals": []}, {"name": "Jumeirah: Jumeirah Beach Hotel, Madinat Jumeirah, Maldives", "group": "Jumeirah (UAE)", "market": "UAE, Maldives", "play": "Gulf flagship", "modules": "Restaurant booking across many outlets, chain app, CRM", "why": "Madinat alone has dozens of restaurants and bars. Restaurant booking and one guest profile across properties show value fast.", "resort": 4, "ai": 4, "link": 1, "hub": 3, "chain": 4, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["Director of Rooms / Guest Services", "Group Director of F&B Outlets", "Director of IT & Innovation"], "signals": []}, {"name": "Atlantis The Palm / Atlantis The Royal", "group": "Kerzner (UAE)", "market": "UAE", "play": "Gulf flagship", "modules": "Restaurant booking, crowd control, signage, staff ops", "why": "Huge single resorts with water park queues and many restaurants. Crowd control and live signage are direct fits.", "resort": 5, "ai": 4, "link": 1, "hub": 3, "chain": 2, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["Director of Rooms / Guest Services", "Group Director of F&B Outlets", "Director of IT & Innovation"], "signals": []}, {"name": "Rotana Hotels: Abu Dhabi and Saudi resorts", "group": "Rotana (UAE)", "market": "UAE, Saudi Arabia", "play": "Regional chain", "modules": "Guest webapp, room service, surveys", "why": "Large Gulf operator with a fast Saudi pipeline. Arabic-first guest webapp and surveys suit its market.", "resort": 3, "ai": 3, "link": 1, "hub": 3, "chain": 5, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["VP Operations", "Corporate Director of IT", "Director of Guest Experience"], "signals": []}, {"name": "The Apurva Kempinski Bali / Nusa Dua resort cluster", "group": "Kempinski & ITDC (Indonesia)", "market": "Indonesia", "play": "Destination resort", "modules": "Smart TV, AI concierge, restaurant booking", "why": "Nusa Dua is a gated resort district of large hotels. One reference there makes the neighbours easy.", "resort": 5, "ai": 3, "link": 1, "hub": 3, "chain": 2, "timing": 2, "reference": "Dreams by Hyatt, Sandos (resort format)", "personas": ["Destination GM / Estate Director", "Director of Transport & Recreation", "Head of IT, Integrated Resort"], "signals": []}], "partners": [{"name": "Oracle OPERA Cloud resellers in Thailand and the Gulf", "type": "PMS", "why": "Most luxury resorts in the region run OPERA, and Hoteligy already integrates it. Resellers know every upcoming opening."}, {"name": "Mews (APAC team)", "type": "PMS", "why": "Listed as coming soon. Mews is growing in Thailand and Bali boutique resorts, so a joint launch gives a ready-made list."}, {"name": "2C2P and Omise (Opn)", "type": "Payments", "why": "The current gateways are European. Thai and Indonesian guests pay with local cards and QR, so a regional gateway removes an objection."}, {"name": "LINE Official Account", "type": "Messaging", "why": "The job ad itself names LINE. Thai guests message hotels there before WhatsApp, and it is not in the inbox integrations yet."}, {"name": "Shiji (Infrasys POS, ReviewPro)", "type": "POS / reviews", "why": "ReviewPro is already connected. Infrasys is common in Asian F&B outlets and would close the room-service loop."}, {"name": "Hotel TV system integrators (e.g. Samsung / LG hospitality partners)", "type": "Hardware", "why": "Smart TV and kiosks need local installers. A reseller deal shortens the 2-4 week rollout in new markets."}], "built": "2026-12-14"};
+const F=[["resort","Resort format",4],["ai","All-inclusive / outlets",5],["link","Link to a live client",5],["hub","Reach from Bangkok",3],["chain","Multi-property rollout",3],["timing","Timing signals",5]];
+const W={};F.forEach(f=>W[f[0]]=f[2]);
+const A=D.accounts.map((a,i)=>({...a,id:i}));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const short=n=>n.split(":")[0];
+function calc(){const fitKeys=F.filter(f=>f[0]!="timing");const fw=fitKeys.reduce((s,f)=>s+W[f[0]],0)||1;const tw=F.reduce((s,f)=>s+W[f[0]],0)||1;
+ A.forEach(a=>{a.fit=Math.round(fitKeys.reduce((s,f)=>s+W[f[0]]*a[f[0]],0)/(5*fw)*100);a.score=Math.round(F.reduce((s,f)=>s+W[f[0]]*a[f[0]],0)/(5*tw)*100);});
+ const r=[...A].sort((x,y)=>y.score-x.score);r.forEach((a,i)=>{a.rank=i+1;a.tier=i<6?"Tier 1":i<13?"Tier 2":"Tier 3"});}
+let sortK="rank",sortD=1;
+function render(){calc();const q=$("#q").value.toLowerCase(),m=$("#fm").value,p=$("#fp").value,t=$("#ft").value;
+ const rows=A.filter(a=>(!q||(a.name+a.group+a.modules).toLowerCase().includes(q))&&(!m||a.market.includes(m))&&(!p||a.play==p)&&(!t||a.tier==t))
+  .sort((x,y)=>{const a=x[sortK],b=y[sortK];return (a>b?1:a<b?-1:0)*sortD*(typeof a=="number"&&sortK!="rank"?-1:1)});
+ $("#tb").innerHTML=rows.map(a=>`<tr onclick="openAcc(${a.id})"><td class="mono" style="color:var(--dim)">${a.rank}</td>
+ <td class="acct"><b>${esc(short(a.name))}</b><small>${esc(a.market)} · ${esc(a.play)}${a.signals.length?` <span class="chip hot">${a.signals.length} signal${a.signals.length>1?"s":""}</span>`:""}</small></td>
+ <td><span class="tier t${a.tier.slice(-1)}">${a.tier}</span></td>
+ <td><span class="bar"><i style="width:${a.fit}%"></i></span><span class="mono">${a.fit}</span></td>
+ <td class="hide-m"><span class="bar t"><i style="width:${a.timing*20}%"></i></span><span class="mono">${a.timing}/5</span></td>
+ <td class="score mono">${a.score}</td><td class="hide-m"><span class="chip">${esc(a.modules.split(",")[0])}</span></td></tr>`).join("")||`<tr><td colspan=7 style="color:var(--dim)">No accounts match.</td></tr>`;
+ kpis();call();}
+function kpis(){const t1=A.filter(a=>a.tier=="Tier 1").length,warm=A.filter(a=>a.play=="Expand an existing client").length,s=A.reduce((n,a)=>n+a.signals.length,0),mk=new Set(A.flatMap(a=>a.market.split(",").map(x=>x.trim()))).size;
+ const avg=Math.round(A.filter(a=>a.tier=="Tier 1").reduce((n,a)=>n+a.score,0)/t1);
+ $("#kpis").innerHTML=[[A.length,"Resort groups ranked","20 groups, hundreds of resorts"],[t1,"Tier 1 accounts",`Average priority ${avg}`],[warm,"Warm doors via live clients","Fairmont, Sheraton, NEOM, Radisson, Occidental"],[s,"Dated buying signals","Openings, signings, expansion"],[mk,"Markets covered","From Bangkok in under 5 hours' flight"]]
+ .map(k=>`<div class="card kpi"><div class="v">${k[0]}</div><div class="l">${k[1]}</div><div class="d">${k[2]}</div></div>`).join("");}
+function call(){const top=[...A].sort((x,y)=>y.score-x.score)[0];$("#call").innerHTML=`<b>${esc(short(top.name))}</b> leads at priority ${top.score}. ${top.signals[0]?esc(top.signals[0].headline)+" ("+top.signals[0].date+"). ":""}Lead with ${esc(top.modules.split(",")[0].toLowerCase())} and use ${esc(top.reference)} as the reference.`;}
+function weights(){$("#ws").innerHTML=F.map(f=>`<label>${f[1]}<span class="mono" id="v_${f[0]}" style="text-align:right">${W[f[0]]}</span></label><input type="range" min="0" max="10" value="${W[f[0]]}" oninput="W['${f[0]}']=+this.value;$('#v_${f[0]}').textContent=this.value;render()">`).join("");}
+function feed(){const all=A.flatMap(a=>a.signals.map(s=>({...s,id:a.id,acc:short(a.name)}))).sort((x,y)=>y.date.localeCompare(x.date));
+ $("#nS").textContent=all.length;
+ $("#feed").innerHTML=all.map(s=>`<div class="it"><div><div class="dt mono">${s.date}</div><div class="ty">${esc(s.type)}</div></div><div><div class="hl">${esc(s.headline)}</div><div class="src"><a href="#" onclick="openAcc(${s.id});return false">${esc(s.acc)}</a> · <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a></div></div></div>`).join("");}
+function heat(){const mk=[...new Set(A.flatMap(a=>a.market.split(",").map(x=>x.trim())))].sort(),pl=[...new Set(A.map(a=>a.play))];
+ const g=$("#hm");g.style.gridTemplateColumns=`170px repeat(${pl.length},minmax(90px,1fr))`;
+ let h=`<div class="h"></div>`+pl.map(p=>`<div class="h">${esc(p)}</div>`).join("");
+ mk.forEach(m=>{h+=`<div class="h" style="color:var(--ink)">${esc(m)}</div>`+pl.map(p=>{const n=A.filter(a=>a.play==p&&a.market.includes(m)).length;return `<div style="background:${n?`rgba(255,122,89,${.15+n*.22})`:"var(--panel2)"};color:${n?"#fff":"var(--dim)"}">${n||"·"}</div>`}).join("")});g.innerHTML=h;}
+function openAcc(id){if(id===0)id=[...A].sort((x,y)=>y.score-x.score)[0].id;const a=A.find(x=>x.id==id);const mods=a.modules.split(",").map(s=>s.trim());
+ $("#dr").innerHTML=`<button class="btn x" onclick="$('#dr').classList.remove('open')">Close</button>
+ <span class="tier t${a.tier.slice(-1)}">${a.tier} · #${a.rank}</span><h2>${esc(a.name)}</h2><p style="color:var(--mute)">${esc(a.group)} · ${esc(a.market)}</p>
+ <div class="fx"><div><b class="mono">${a.score}</b><span>Priority</span></div><div><b class="mono">${a.fit}</b><span>Fit</span></div><div><b class="mono">${a.timing}/5</b><span>Timing</span></div></div>
+ <h4>Why Hoteligy wins here</h4><p>${esc(a.why)}</p>
+ <h4>Entry play</h4><p>${esc(a.play)}. Reference: <b>${esc(a.reference)}</b>.</p>
+ <h4>Modules to lead with</h4><p>${mods.map(m=>`<span class="chip">${esc(m)}</span>`).join("")}</p>
+ <h4>Buying signals</h4>${a.signals.length?`<ul>${a.signals.map(s=>`<li><span class="mono" style="color:var(--dim)">${s.date}</span> ${esc(s.headline)} (<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a>)</li>`).join("")}</ul>`:`<p style="color:var(--dim)">No dated signal in the last 6 months. Worth a watch before outreach.</p>`}
+ <h4>Buying committee</h4><ul>${a.personas.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>
+ <h4>Three-touch opener</h4><ol>
+ <li><b>Day 1, email to ${esc(a.personas[0].split("(")[0].trim())}:</b> ${a.signals[0]?`congratulate on "${esc(a.signals[0].headline.split(":")[0])}" and `:""}show how ${esc(a.reference.split(",")[0].split("(")[0].trim())} uses ${esc(mods[0].toLowerCase())} to cut front-desk inquiries by about 40%.</li>
+ <li><b>Day 3, LinkedIn to ${esc(a.personas[1].split("(")[0].trim())}:</b> one short note on ${esc((mods[1]||mods[0]).toLowerCase())} for ${esc(a.market.split(",")[0])} guests.</li>
+ <li><b>Day 7, call:</b> offer a 20-minute walkthrough of a live resort, setup in 2 to 4 weeks.</li></ol>`;
+ $("#dr").classList.add("open");}
+document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=sortK==k?-sortD:1;sortK=k;render()});
+["#q","#fm","#fp","#ft"].forEach(s=>$(s).oninput=render);
+$("#fm").innerHTML+=[...new Set(A.flatMap(a=>a.market.split(",").map(x=>x.trim())))].sort().map(m=>`<option>${esc(m)}</option>`).join("");
+$("#fp").innerHTML+=[...new Set(A.map(a=>a.play))].map(m=>`<option>${esc(m)}</option>`).join("");
+$("#pt").innerHTML=D.partners.map(p=>`<tr><td><b>${esc(p.name)}</b></td><td><span class="chip">${esc(p.type)}</span></td><td style="color:var(--mute)">${esc(p.why)}</td></tr>`).join("");
+$("#nA").textContent=A.length;$("#nP").textContent=D.partners.length;$("#built").textContent=$("#built2").textContent=D.built;
+$("#csv").onclick=()=>{const c=[["rank","tier","account","group","market","play","fit","timing","priority","reference","lead_modules","signals"]].concat([...A].sort((x,y)=>x.rank-y.rank).map(a=>[a.rank,a.tier,a.name,a.group,a.market,a.play,a.fit,a.timing,a.score,a.reference,a.modules,a.signals.map(s=>s.date+" "+s.headline).join(" | ")]));
+ const b=new Blob([c.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n")],{type:"text/csv"});const l=document.createElement("a");l.href=URL.createObjectURL(b);l.download="hoteligy-asia-me-accounts.csv";l.click();};
+document.addEventListener("keydown",e=>{if(e.key=="Escape")$("#dr").classList.remove("open")});
+weights();feed();heat();render();
+</script>
+</body>
+</html>

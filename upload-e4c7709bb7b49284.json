@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Oracle OPERA Cloud resellers in Thailand and the Gulf",
+  "type": "PMS",
+  "why": "Most luxury resorts in the region run OPERA, and Hoteligy already integrates it. Resellers know every upcoming opening."
+ },
+ {
+  "name": "Mews (APAC team)",
+  "type": "PMS",
+  "why": "Listed as coming soon. Mews is growing in Thailand and Bali boutique resorts, so a joint launch gives a ready-made list."
+ },
+ {
+  "name": "2C2P and Omise (Opn)",
+  "type": "Payments",
+  "why": "The current gateways are European. Thai and Indonesian guests pay with local cards and QR, so a regional gateway removes an objection."
+ },
+ {
+  "name": "LINE Official Account",
+  "type": "Messaging",
+  "why": "The job ad itself names LINE. Thai guests message hotels there before WhatsApp, and it is not in the inbox integrations yet."
+ },
+ {
+  "name": "Shiji (Infrasys POS, ReviewPro)",
+  "type": "POS / reviews",
+  "why": "ReviewPro is already connected. Infrasys is common in Asian F&B outlets and would close the room-service loop."
+ },
+ {
+  "name": "Hotel TV system integrators (e.g. Samsung / LG hospitality partners)",
+  "type": "Hardware",
+  "why": "Smart TV and kiosks need local installers. A reseller deal shortens the 2-4 week rollout in new markets."
+ }
+]

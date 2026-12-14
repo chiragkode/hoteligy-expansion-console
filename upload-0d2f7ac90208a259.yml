@@ -1,0 +1,18 @@
+name: Refresh signals
+on:
+  schedule: [{cron: "30 2 * * 1"}]   # Mondays 08:00 IST
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scraper/collect_signals.py
+        env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}"}
+      - run: python scraper/build.py
+      - run: |
+          git config user.name "radar-bot"; git config user.email "radar-bot@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || git commit -m "Weekly signal refresh"; git push
